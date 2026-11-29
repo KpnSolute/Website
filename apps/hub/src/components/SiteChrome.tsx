@@ -83,7 +83,7 @@ export function SiteFooter() {
           <Link to="/terms">Terms</Link>
         </nav>
       </div>
-      <p className="pub-footer-legal">KpnSolute. All rights reserved.</p>
+      <p className="pub-footer-legal">© {new Date().getFullYear()} Jeremiah J. McDowell. All rights reserved.</p>
     </footer>
   );
 }
