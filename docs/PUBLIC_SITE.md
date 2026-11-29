@@ -11,8 +11,8 @@ privacy of customer materials) and `governance/LEGAL_STATUS_AND_IP.md`. Change t
 
 ## Rules (enforced by `content/site.test.ts`)
 
-- **No company-entity claim.** KpnLLC is not a formed legal entity: never "LLC", "Inc", "Corporation", or a
-  named copyright holder. The footer says "KpnSolute. All rights reserved."
+- **No premature company-entity claim.** KpnSolute is not yet a formed legal entity. Do not use "LLC", "Inc", or "Corporation" as an existing legal entity until verified.
+- **Interim copyright attribution (owner-approved, 2026-11-29).** For original work owned by Jeremiah J. McDowell, all KpnSolute-managed public product and company websites must display `© [current year] Jeremiah J. McDowell. All rights reserved.` Preserve third-party rights, client ownership, contributor attribution, and applicable open-source licenses. Do not claim rights to material not owned by Jeremiah J. McDowell. After the relevant LLC is legally formed and the applicable intellectual property is formally assigned to it, update that product’s notice to the verified legal entity name. LLC formation alone does not transfer copyright. Personal Keynote content remains personally attributed unless separately assigned. Do not change legal operators, billing, or license terms merely by changing a footer.
 - **No customer is named.** Customers are independent and their materials private (no MJCC, Miami, LionCafe).
 - **No partner is listed until the owner approves one.** `PARTNERS` is empty on purpose; customers are not partners.
 - **Products are described by what they are for**, not by unverified capability. Tradora carries "not financial advice".
