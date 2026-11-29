@@ -1,5 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
+import { CopyrightFooter } from '@kpn/design-system';
 import { ConsumerConsentApp } from './consumer/ConsentApp';
 import { AccountAuthPage } from './account/AccountAuthPage';
 import { AccountVerifyPage } from './account/AccountVerifyPage';
@@ -67,5 +68,8 @@ function NotFound() {
 export { resolveRoute };
 
 createRoot(document.getElementById('root')!).render(
-  <React.StrictMode>{resolveRoute(window.location.pathname)}</React.StrictMode>,
+  <React.StrictMode>
+    {resolveRoute(window.location.pathname)}
+    <CopyrightFooter />
+  </React.StrictMode>,
 );

@@ -343,8 +343,10 @@
   padding-inline: var(--kpn-space-5);
   max-width: 1120px;
   margin: var(--kpn-space-5) auto 0;
-  color: var(--kpn-color-text-faint);
+  color: var(--kpn-color-text);
   font-size: var(--kpn-font-size-sm);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .pub-logo {

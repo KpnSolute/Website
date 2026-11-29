@@ -10,3 +10,4 @@ export * from './components/Spinner';
 export * from './components/Table';
 export * from './components/Tabs';
 export * from './components/AppShell';
+export * from './components/CopyrightFooter';

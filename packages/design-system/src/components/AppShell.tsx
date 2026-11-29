@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { CopyrightFooter } from './CopyrightFooter';
 
 export interface NavItem {
   key: string;
@@ -78,6 +79,7 @@ export function AppShell({ productName, navItems = [], headerActions, children }
         ) : null}
         <main style={{ flex: 1, padding: 'var(--kpn-space-6)', maxWidth: 1040 }}>{children}</main>
       </div>
+      <CopyrightFooter />
     </div>
   );
 }
